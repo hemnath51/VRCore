@@ -1,0 +1,9 @@
+{
+    "name": "CompanyCore.Input",
+    "rootNamespace": "CompanyCore",
+    "references": [
+        "CompanyCore.Core",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": true
+}

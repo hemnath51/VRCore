@@ -1,0 +1,6 @@
+{
+    "name": "CompanyCore.Core",
+    "rootNamespace": "CompanyCore",
+    "references": [],
+    "autoReferenced": true
+}

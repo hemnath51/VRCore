@@ -1,0 +1,12 @@
+{
+    "name": "CompanyCore.Locomotion.VR",
+    "rootNamespace": "CompanyCore",
+    "references": [
+        "CompanyCore.Core",
+        "CompanyCore.Input",
+        "Unity.InputSystem",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "autoReferenced": true
+}

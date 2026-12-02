@@ -1,0 +1,13 @@
+{
+    "name": "CompanyCore.Input.Tests",
+    "rootNamespace": "CompanyCore.Tests",
+    "references": [
+        "CompanyCore.Core",
+        "CompanyCore.Input",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_EDITOR || DEVELOPMENT_BUILD"
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "CompanyCore.Input.Tests.Editor",
+    "rootNamespace": "CompanyCore.Tests.EditorTools",
+    "references": [
+        "CompanyCore.Core",
+        "CompanyCore.Input",
+        "CompanyCore.Input.Tests",
+        "CompanyCore.Locomotion.VR",
+        "Unity.InputSystem",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.Management",
+        "Unity.XR.Management.Editor",
+        "Unity.XR.OpenXR",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}
