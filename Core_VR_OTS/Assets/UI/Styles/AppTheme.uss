@@ -1,0 +1,50 @@
+/* AppTheme.uss - Shared theme variables and utilities */
+
+:root {
+    --color-bg-dark: rgb(20, 20, 20);
+    --color-bg-mid: rgb(40, 40, 50);
+    --color-bg-light: rgb(60, 60, 70);
+
+    --color-text-primary: rgb(255, 255, 255);
+    --color-text-secondary: rgb(180, 180, 200);
+    --color-text-muted: rgb(100, 100, 120);
+
+    --color-primary: rgb(80, 150, 255);
+    --color-primary-hover: rgb(100, 170, 255);
+    --color-primary-active: rgb(60, 130, 235);
+
+    --color-error: rgb(255, 100, 100);
+    --color-error-bg: rgba(255, 100, 100, 0.1);
+
+    --color-success: rgb(100, 255, 150);
+    --color-success-bg: rgba(100, 255, 150, 0.1);
+
+    --color-border: rgba(100, 100, 120, 0.3);
+    --color-border-hover: rgba(100, 100, 120, 0.6);
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 40px;
+
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 12px;
+
+    --font-size-xs: 10px;
+    --font-size-sm: 12px;
+    --font-size-md: 14px;
+    --font-size-lg: 16px;
+    --font-size-xl: 20px;
+    --font-size-xxl: 28px;
+}
+
+.--hidden {
+    display: none !important;
+}
+
+.--visible {
+    display: flex !important;
+}

@@ -1,0 +1,64 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/AppTheme.uss?fileID=7433441132597879392&amp;guid=00000000000000000000000000000000&amp;type=3#AppTheme"/>
+    <Style src="project://database/Assets/UI/Main/MainScreen.uss?fileID=7433441132597879392&amp;guid=00000000000000000000000000000000&amp;type=3#MainScreen"/>
+
+    <ui:VisualElement name="main-screen" class="main-screen">
+        <ui:VisualElement name="top-bar" class="main-screen__top-bar">
+            <ui:Label name="app-title" text="VR Core Training System" class="main-screen__title"/>
+            <ui:VisualElement name="top-bar-spacer" class="main-screen__spacer"/>
+            <ui:Label name="user-info" text="Welcome, User" class="main-screen__user-info"/>
+            <ui:Button name="logout-btn" text="Logout" class="main-screen__logout-btn"/>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="content-area" class="main-screen__content-area">
+            <ui:VisualElement name="left-sidebar" class="main-screen__sidebar main-screen__sidebar--left">
+                <ui:Label text="Navigation" class="main-screen__sidebar-title"/>
+                <ui:ScrollView name="nav-scroll" class="main-screen__nav-container">
+                    <ui:Button name="nav-btn-overview" text="Overview" class="main-screen__nav-btn main-screen__nav-btn--active"/>
+                    <ui:Button name="nav-btn-modules" text="Training Modules" class="main-screen__nav-btn"/>
+                    <ui:Button name="nav-btn-progress" text="Progress" class="main-screen__nav-btn"/>
+                    <ui:Button name="nav-btn-reports" text="Reports" class="main-screen__nav-btn"/>
+                    <ui:Button name="nav-btn-settings" text="Settings" class="main-screen__nav-btn"/>
+                </ui:ScrollView>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="main-panel" class="main-screen__main-panel">
+                <ui:Label name="panel-title" text="Overview" class="main-screen__panel-title"/>
+                <ui:ScrollView name="panel-content" class="main-screen__panel-content">
+                    <ui:VisualElement name="status-row" class="main-screen__status-row">
+                        <ui:VisualElement name="status-card-1" class="main-screen__status-card">
+                            <ui:Label text="Training Sessions" class="main-screen__card-label"/>
+                            <ui:Label name="stat-1" text="12" class="main-screen__card-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="status-card-2" class="main-screen__status-card">
+                            <ui:Label text="Total Hours" class="main-screen__card-label"/>
+                            <ui:Label name="stat-2" text="45.5" class="main-screen__card-value"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="status-card-3" class="main-screen__status-card">
+                            <ui:Label text="Completion Rate" class="main-screen__card-label"/>
+                            <ui:Label name="stat-3" text="88%" class="main-screen__card-value"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="right-sidebar" class="main-screen__sidebar main-screen__sidebar--right">
+                <ui:Label text="Quick Stats" class="main-screen__sidebar-title"/>
+                <ui:ScrollView name="stats-scroll" class="main-screen__stats-container">
+                    <ui:VisualElement name="stat-item-1" class="main-screen__stat-item">
+                        <ui:Label text="Avg Score" class="main-screen__stat-label"/>
+                        <ui:Label text="94%" class="main-screen__stat-value"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="stat-item-2" class="main-screen__stat-item">
+                        <ui:Label text="Level" class="main-screen__stat-label"/>
+                        <ui:Label text="Intermediate" class="main-screen__stat-value"/>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="bottom-bar" class="main-screen__bottom-bar">
+            <ui:Label text="VR Core | Last Sync: Just now" class="main-screen__footer-text"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

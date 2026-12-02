@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/AppTheme.uss?fileID=7433441132597879392&amp;guid=00000000000000000000000000000000&amp;type=3#AppTheme"/>
+    <Style src="project://database/Assets/UI/Shell/AppShell.uss?fileID=7433441132597879392&amp;guid=00000000000000000000000000000000&amp;type=3#AppShell"/>
+
+    <!-- Main container for the entire application -->
+    <ui:VisualElement name="app-shell" class="app-shell">
+        <!-- Screen host - screens swap in/out here -->
+        <ui:VisualElement name="screen-host" class="app-shell__screen-host"/>
+
+        <!-- Optional: Persistent overlays that survive screen transitions -->
+        <ui:VisualElement name="overlay-container" class="app-shell__overlay-container" style="display: none;"/>
+    </ui:VisualElement>
+</ui:UXML>
