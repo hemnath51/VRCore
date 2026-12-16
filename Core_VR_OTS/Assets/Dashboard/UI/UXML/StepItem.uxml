@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement class="step">
+        <ui:VisualElement name="step-circle" class="step__circle">
+            <ui:Label name="step-number" class="step__number"/>
+            <ui:VisualElement name="step-check" class="icon icon--check step__check"/>
+        </ui:VisualElement>
+        <ui:Label name="step-title" class="step__title"/>
+        <ui:Label name="step-state" class="step__state"/>
+    </ui:VisualElement>
+</ui:UXML>

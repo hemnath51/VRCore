@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:dash="VRCore.Dashboard" editor-extension-mode="False">
+    <Style src="../USS/ProgressPanel.uss"/>
+    <ui:VisualElement class="progress-panel">
+        <ui:Label text="Your Progress" class="progress-panel__title"/>
+        <ui:VisualElement class="progress-panel__ring">
+            <dash:ProgressRing name="overall-ring" class="progress-panel__ring-canvas"/>
+            <ui:VisualElement class="progress-panel__ring-center" picking-mode="Ignore">
+                <ui:Label name="overall-percent" text="0%" class="progress-panel__percent"/>
+                <ui:Label text="Overall Completion" class="progress-panel__caption"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement class="progress-panel__stat">
+            <ui:Label text="Completed" class="progress-panel__stat-label"/>
+            <ui:Label name="completed-value" text="0 / 0 Modules" class="progress-panel__stat-value"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="progress-panel__stat">
+            <ui:Label text="Score" class="progress-panel__stat-label"/>
+            <ui:Label name="score-value" text="0 / 0" class="progress-panel__stat-value"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

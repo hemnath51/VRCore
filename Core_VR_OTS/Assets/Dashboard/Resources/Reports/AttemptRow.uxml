@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="attempt-row" class="rep-row">
+        <ui:VisualElement class="rep-cell rep-cell--module rep-cell--module-row">
+            <ui:VisualElement name="attempt-icon" class="icon rep-row__icon" picking-mode="Ignore"/>
+            <ui:Label name="attempt-module" class="rep-row__module"/>
+        </ui:VisualElement>
+        <ui:Label name="attempt-date" class="rep-cell rep-cell--date"/>
+        <ui:Label name="attempt-score" class="rep-cell rep-cell--score rep-cell--strong"/>
+        <ui:Label name="attempt-duration" class="rep-cell rep-cell--duration"/>
+        <ui:VisualElement class="rep-cell rep-cell--result">
+            <ui:VisualElement name="attempt-result" class="rep-result">
+                <ui:VisualElement name="attempt-result-icon" class="icon rep-result__icon" picking-mode="Ignore"/>
+                <ui:Label name="attempt-result-text" class="rep-result__text"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

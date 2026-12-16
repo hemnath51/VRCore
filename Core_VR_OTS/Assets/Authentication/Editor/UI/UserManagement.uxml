@@ -1,0 +1,82 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <Style src="project://database/Assets/Authentication/Editor/UI/UserManagement.uss"/>
+    <ui:VisualElement class="um-root">
+
+        <ui:VisualElement class="um-header">
+            <ui:Label text="User Management" class="um-title"/>
+            <ui:Label name="storage-path" class="um-path"/>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="um-stats">
+            <ui:VisualElement class="um-stat"><ui:Label name="stat-total" text="0" class="um-stat__value"/><ui:Label text="Total Users" class="um-stat__label"/></ui:VisualElement>
+            <ui:VisualElement class="um-stat"><ui:Label name="stat-active" text="0" class="um-stat__value um-stat__value--ok"/><ui:Label text="Active" class="um-stat__label"/></ui:VisualElement>
+            <ui:VisualElement class="um-stat"><ui:Label name="stat-disabled" text="0" class="um-stat__value um-stat__value--warn"/><ui:Label text="Disabled" class="um-stat__label"/></ui:VisualElement>
+            <ui:VisualElement class="um-stat"><ui:Label name="stat-admin" text="0" class="um-stat__value um-stat__value--accent"/><ui:Label text="Admins" class="um-stat__label"/></ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="um-toolbar">
+            <uie:ToolbarSearchField name="search" class="um-search"/>
+            <ui:Button name="btn-create" text="Create" class="um-btn um-btn--primary"/>
+            <ui:Button name="btn-edit" text="Edit" class="um-btn"/>
+            <ui:Button name="btn-reset" text="Reset Password" class="um-btn"/>
+            <ui:Button name="btn-toggle" text="Disable" class="um-btn"/>
+            <ui:Button name="btn-delete" text="Delete" class="um-btn um-btn--danger"/>
+            <ui:Button name="btn-refresh" text="Refresh" class="um-btn"/>
+        </ui:VisualElement>
+
+        <ui:Label name="banner" text="" class="um-banner"/>
+
+        <ui:VisualElement class="um-body">
+            <ui:VisualElement class="um-table">
+                <ui:VisualElement class="um-row um-row--header">
+                    <ui:Label text="ID" class="um-cell um-cell--id"/>
+                    <ui:Label text="Full Name" class="um-cell um-cell--name"/>
+                    <ui:Label text="Username" class="um-cell um-cell--user"/>
+                    <ui:Label text="Role" class="um-cell um-cell--role"/>
+                    <ui:Label text="Status" class="um-cell um-cell--status"/>
+                    <ui:Label text="Created" class="um-cell um-cell--date"/>
+                    <ui:Label text="Last Login" class="um-cell um-cell--date"/>
+                    <ui:Label text="Actions" class="um-cell um-cell--actions"/>
+                </ui:VisualElement>
+                <ui:ListView name="user-list" class="um-list"/>
+                <ui:Label name="empty-label" text="No users found." class="um-empty"/>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="um-details">
+                <ui:Label text="Details" class="um-section-title"/>
+
+                <ui:VisualElement name="details-view">
+                    <ui:Label name="details-placeholder" text="Select a user to see details." class="um-muted"/>
+                    <ui:VisualElement name="details-fields">
+                        <ui:Label name="d-id" class="um-detail"/>
+                        <ui:Label name="d-name" class="um-detail"/>
+                        <ui:Label name="d-user" class="um-detail"/>
+                        <ui:Label name="d-role" class="um-detail"/>
+                        <ui:Label name="d-status" class="um-detail"/>
+                        <ui:Label name="d-created" class="um-detail"/>
+                        <ui:Label name="d-login" class="um-detail"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="edit-form" class="um-form">
+                    <ui:Label name="form-title" text="Edit User" class="um-section-title"/>
+                    <ui:VisualElement name="identity-section">
+                        <ui:TextField name="f-fullname" label="Full Name"/>
+                        <ui:TextField name="f-username" label="Username"/>
+                        <uie:EnumField name="f-role" label="Role"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="password-section">
+                        <ui:TextField name="f-password" label="Password" password="true"/>
+                        <ui:TextField name="f-confirm" label="Confirm" password="true"/>
+                        <ui:Label text="At least 8 characters with upper-case, lower-case and a number." class="um-muted"/>
+                    </ui:VisualElement>
+                    <ui:Label name="form-message" text="" class="um-form-message"/>
+                    <ui:VisualElement class="um-form-buttons">
+                        <ui:Button name="btn-save" text="Save" class="um-btn um-btn--primary"/>
+                        <ui:Button name="btn-cancel" text="Cancel" class="um-btn"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

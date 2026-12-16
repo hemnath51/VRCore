@@ -143,7 +143,7 @@ namespace CompanyCore.Logging
                     {
                         File.Delete(archivedFile);
                     }
-                    File.Move(currentFilePath, archivedFile);
+                    File.Move(currentFilePath, archivedFile);   
                 }
 
                 InitializeLogFile();

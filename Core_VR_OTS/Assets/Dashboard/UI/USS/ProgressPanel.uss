@@ -1,0 +1,82 @@
+/* "Your Progress" panel. Self-contained so the template can be reused on any screen. */
+.progress-panel {
+    flex-grow: 1;
+    padding: 16px 20px;
+    background-color: rgba(12, 34, 58, 0.95);
+    border-width: 1px;
+    border-color: rgba(44, 130, 180, 0.45);
+    border-radius: 18px;
+    color: rgb(255, 255, 255);
+}
+
+.progress-panel__title {
+    font-size: 22px;
+    -unity-font-style: bold;
+    margin: 0 0 8px 0;
+    padding: 0;
+    color: rgb(255, 255, 255);
+}
+
+.progress-panel__ring {
+    width: 132px;
+    height: 132px;
+    align-self: center;
+    margin-bottom: 10px;
+}
+
+.progress-panel__ring-canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.progress-panel__ring-center {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress-panel__percent {
+    font-size: 28px;
+    -unity-font-style: bold;
+    margin: 0;
+    padding: 0;
+    color: rgb(255, 255, 255);
+}
+
+.progress-panel__caption {
+    font-size: 11px;
+    margin: 0;
+    padding: 0;
+    color: rgb(150, 175, 205);
+}
+
+.progress-panel__stat {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 0;
+    border-top-width: 1px;
+    border-top-color: rgba(214, 226, 240, 0.15);
+}
+
+.progress-panel__stat-label {
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    color: rgb(190, 208, 228);
+}
+
+.progress-panel__stat-value {
+    font-size: 15px;
+    -unity-font-style: bold;
+    margin: 0;
+    padding: 0;
+    color: rgb(255, 255, 255);
+}

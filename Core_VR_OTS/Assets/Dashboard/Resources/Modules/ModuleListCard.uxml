@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="card-slot" class="mod-slot">
+        <ui:VisualElement name="card" class="mod-card">
+            <ui:VisualElement name="card-image" class="mod-card__image">
+                <ui:VisualElement name="card-placeholder" class="icon icon--image mod-card__placeholder"/>
+                <ui:Label name="card-number" class="mod-card__number"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="mod-card__body">
+                <ui:Label name="card-title" class="mod-card__title"/>
+                <ui:Label name="card-outcomes" class="mod-card__outcomes"/>
+                <ui:VisualElement class="mod-card__meta">
+                    <ui:Label name="card-duration" class="mod-pill mod-pill--time"/>
+                    <ui:Label name="card-difficulty" class="mod-pill mod-pill--difficulty"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="mod-card__spacer"/>
+                <ui:VisualElement class="mod-card__footer">
+                    <ui:VisualElement name="card-status" class="mod-status">
+                        <ui:VisualElement class="mod-status__dot"/>
+                        <ui:Label name="card-status-text" class="mod-status__text"/>
+                    </ui:VisualElement>
+                    <ui:Button name="card-button" class="module-btn mod-card__button">
+                        <ui:VisualElement name="card-button-icon" class="icon module-btn__icon" picking-mode="Ignore"/>
+                        <ui:Label name="card-button-label" class="module-btn__label" picking-mode="Ignore"/>
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 366ee8d94d993904da231fdca394ec94, type: 3}
+  m_Name: ReportConfig
+  m_EditorClassIdentifier: Assembly-CSharp::VRCore.Dashboard.ReportConfig
+  attempts:
+  - trainee: Hemnath S
+    moduleId: module-1
+    timestamp: 2025-01-05 09:30
+    scorePercent: 72
+    durationMinutes: 20
+    passed: 1
+    safetyChecksPassed: 3
+    safetyChecksTotal: 4
+  - trainee: Hemnath S
+    moduleId: module-1
+    timestamp: 2025-01-09 14:05
+    scorePercent: 78
+    durationMinutes: 20
+    passed: 1
+    safetyChecksPassed: 4
+    safetyChecksTotal: 4
+  - trainee: Hemnath S
+    moduleId: module-3
+    timestamp: 2025-01-14 11:02
+    scorePercent: 82
+    durationMinutes: 25
+    passed: 1
+    safetyChecksPassed: 5
+    safetyChecksTotal: 5
+  - trainee: Hemnath S
+    moduleId: module-2
+    timestamp: 2025-01-20 15:17
+    scorePercent: 68
+    durationMinutes: 30
+    passed: 1
+    safetyChecksPassed: 3
+    safetyChecksTotal: 4
+  - trainee: Hemnath S
+    moduleId: module-1
+    timestamp: 2025-01-26 10:24
+    scorePercent: 92
+    durationMinutes: 20
+    passed: 1
+    safetyChecksPassed: 4
+    safetyChecksTotal: 4
+  - trainee: Priya N
+    moduleId: module-1
+    timestamp: 2025-01-07 10:10
+    scorePercent: 85
+    durationMinutes: 20
+    passed: 1
+    safetyChecksPassed: 4
+    safetyChecksTotal: 4
+  - trainee: Priya N
+    moduleId: module-2
+    timestamp: 2025-01-15 13:40
+    scorePercent: 74
+    durationMinutes: 30
+    passed: 1
+    safetyChecksPassed: 3
+    safetyChecksTotal: 4
+  - trainee: Priya N
+    moduleId: module-3
+    timestamp: 2025-02-03 09:15
+    scorePercent: 58
+    durationMinutes: 25
+    passed: 0
+    safetyChecksPassed: 3
+    safetyChecksTotal: 5

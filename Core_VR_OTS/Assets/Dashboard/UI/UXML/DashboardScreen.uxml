@@ -1,0 +1,146 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:dash="VRCore.Dashboard" editor-extension-mode="False">
+    <Style src="../../../UI/Styles/AppTheme.uss"/>
+    <Style src="../USS/DashboardScreen.uss"/>
+    <ui:Template name="NavItem" src="NavItem.uxml"/>
+    <ui:Template name="StepItem" src="StepItem.uxml"/>
+    <ui:Template name="ModuleCard" src="ModuleCard.uxml"/>
+    <ui:Template name="ProgressPanel" src="ProgressPanel.uxml"/>
+
+    <ui:VisualElement name="dashboard-screen" class="dashboard">
+
+        <!-- ============ Header ============ -->
+        <ui:VisualElement name="header" class="header">
+            <ui:VisualElement class="brand">
+                <ui:VisualElement name="brand-logo" class="brand__logo"/>
+                <ui:VisualElement class="brand__divider"/>
+                <ui:VisualElement class="brand__text">
+                    <ui:Label name="brand-title" text="VR Training" class="brand__title"/>
+                    <ui:Label name="brand-tagline" text="Learn • Practice • Perform" class="brand__tagline"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="header__spacer"/>
+
+            <ui:VisualElement class="header__actions">
+                <ui:Button name="settings-btn" class="icon-btn" tooltip="Settings">
+                    <ui:VisualElement class="icon icon--settings icon-btn__icon" picking-mode="Ignore"/>
+                </ui:Button>
+                <ui:Button name="notification-btn" class="icon-btn" tooltip="Notifications">
+                    <ui:VisualElement class="icon icon--bell icon-btn__icon" picking-mode="Ignore"/>
+                    <ui:Label name="notification-badge" text="0" class="badge" picking-mode="Ignore"/>
+                </ui:Button>
+                <ui:Button name="profile-btn" class="profile-btn" tooltip="Account">
+                    <ui:VisualElement class="profile-btn__avatar" picking-mode="Ignore">
+                        <ui:VisualElement class="icon icon--user profile-btn__avatar-icon" picking-mode="Ignore"/>
+                    </ui:VisualElement>
+                    <ui:Label name="profile-name" text="User" class="profile-btn__name" picking-mode="Ignore"/>
+                    <ui:VisualElement class="icon icon--chevron-down profile-btn__chevron" picking-mode="Ignore"/>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- ============ Body ============ -->
+        <ui:VisualElement class="body">
+
+            <!-- Sidebar -->
+            <ui:VisualElement name="sidebar" class="sidebar">
+                <ui:Instance template="NavItem" name="nav-home"/>
+                <ui:Instance template="NavItem" name="nav-modules"/>
+                <ui:Instance template="NavItem" name="nav-reports"/>
+                <ui:Instance template="NavItem" name="nav-certificates"/>
+                <ui:Instance template="NavItem" name="nav-help"/>
+                <ui:VisualElement class="sidebar__spacer"/>
+                <ui:Instance template="NavItem" name="nav-logout"/>
+            </ui:VisualElement>
+
+            <!-- Content -->
+            <ui:ScrollView name="content" class="content" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+
+                <!-- Row 1: hero + industrial training -->
+                <ui:VisualElement class="row row--top">
+                    <ui:VisualElement name="hero" class="hero">
+                        <ui:Label name="hero-title" text="Step into a &lt;color=#22D3EE&gt;Virtual Learning&lt;/color&gt; Experience!" enable-rich-text="true" class="hero__title"/>
+                        <ui:Label name="hero-subtitle" text="Build Skills • Gain Confidence • Grow Your Expertise" class="hero__subtitle"/>
+                        <ui:Button name="start-training-btn" class="primary-btn hero__cta">
+                            <ui:VisualElement class="icon icon--play primary-btn__icon" picking-mode="Ignore"/>
+                            <ui:Label text="Start Training" class="primary-btn__label" picking-mode="Ignore"/>
+                        </ui:Button>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement name="industrial-panel" class="panel panel--training">
+                        <ui:VisualElement class="panel__head">
+                            <ui:Label text="INDUSTRIAL TRAINING" class="panel__eyebrow"/>
+                            <ui:Label name="assessment-badge" text="ASSESSMENT REQUIRED" class="pill"/>
+                        </ui:VisualElement>
+                        <ui:Label name="training-area" text="Production Line Operations" class="panel__title"/>
+
+                        <ui:VisualElement class="competency">
+                            <ui:VisualElement class="competency__row">
+                                <ui:Label text="Competency Progress" class="competency__label"/>
+                                <ui:Label name="competency-value" text="0%" class="competency__value"/>
+                            </ui:VisualElement>
+                            <ui:VisualElement class="bar">
+                                <ui:VisualElement name="competency-fill" class="bar__fill"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+
+                        <ui:VisualElement name="step-path" class="step-path">
+                            <ui:Instance template="StepItem" name="step-1" class="step-slot"/>
+                            <ui:VisualElement name="connector-1" class="connector"/>
+                            <ui:Instance template="StepItem" name="step-2" class="step-slot"/>
+                            <ui:VisualElement name="connector-2" class="connector"/>
+                            <ui:Instance template="StepItem" name="step-3" class="step-slot"/>
+                            <ui:VisualElement name="connector-3" class="connector"/>
+                            <ui:Instance template="StepItem" name="step-4" class="step-slot"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Row 2: progress + modules -->
+                <ui:VisualElement class="row row--middle">
+                    <ui:Instance template="ProgressPanel" name="progress-panel" class="progress-slot"/>
+
+                    <ui:VisualElement name="modules-section" class="modules">
+                        <ui:Label text="Training Modules" class="section-title"/>
+                        <ui:VisualElement name="module-row" class="module-row">
+                            <ui:Instance template="ModuleCard" name="module-card-1" class="module-slot"/>
+                            <ui:Instance template="ModuleCard" name="module-card-2" class="module-slot"/>
+                            <ui:Instance template="ModuleCard" name="module-card-3" class="module-slot"/>
+                            <ui:Instance template="ModuleCard" name="module-card-4" class="module-slot"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Row 3: certificate promotion -->
+                <ui:VisualElement name="certificate-card" class="panel promo">
+                    <ui:VisualElement name="trophy" class="icon icon--trophy promo__trophy"/>
+                    <ui:Label name="promo-text" text="Complete More Modules &amp; Earn Certificates!" class="promo__text"/>
+                    <ui:Button name="start-now-btn" class="primary-btn primary-btn--compact">
+                        <ui:Label text="Start Now" class="primary-btn__label" picking-mode="Ignore"/>
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+
+        <!-- ============ Footer ============ -->
+        <ui:VisualElement name="footer" class="footer">
+            <ui:VisualElement class="footer__item">
+                <ui:VisualElement class="status-dot status-dot--ok"/>
+                <ui:Label name="status-system" text="System Ready" class="footer__text"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="footer__item">
+                <ui:VisualElement class="status-dot status-dot--info"/>
+                <ui:Label name="status-vr" text="VR Mode Active" class="footer__text"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="header__spacer"/>
+            <ui:Label name="footer-tagline" text="Your Skill, Our Mission" class="footer__tagline"/>
+        </ui:VisualElement>
+
+        <!-- Profile dropdown (floats above everything) -->
+        <ui:VisualElement name="profile-menu" class="menu">
+            <ui:Button name="menu-profile" text="Profile" class="menu__item"/>
+            <ui:Button name="menu-settings" text="Settings" class="menu__item"/>
+            <ui:Button name="menu-logout" text="Logout" class="menu__item menu__item--danger"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

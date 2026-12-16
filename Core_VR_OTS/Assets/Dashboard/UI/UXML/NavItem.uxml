@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Button class="nav-item">
+        <ui:VisualElement name="nav-icon" class="icon nav-item__icon" picking-mode="Ignore"/>
+        <ui:Label name="nav-label" class="nav-item__label" picking-mode="Ignore"/>
+    </ui:Button>
+</ui:UXML>

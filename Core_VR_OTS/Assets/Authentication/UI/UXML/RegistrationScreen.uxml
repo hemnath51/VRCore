@@ -1,0 +1,108 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/AppTheme.uss"/>
+    <Style src="project://database/Assets/UI/Login/LoginScreen.uss"/>
+    <Style src="project://database/Assets/Authentication/UI/USS/RegistrationScreen.uss"/>
+
+    <ui:VisualElement name="register-screen" class="login-screen">
+        <ui:VisualElement class="login-screen__bg"/>
+
+        <ui:VisualElement class="brand">
+            <ui:VisualElement class="brand__logo"/>
+            <ui:VisualElement class="brand__divider"/>
+            <ui:VisualElement class="brand__text">
+                <ui:Label text="VR Training" class="brand__title"/>
+                <ui:VisualElement class="brand__tagline">
+                    <ui:Label text="Learn" class="brand__tagline-text"/>
+                    <ui:Label text="•" class="brand__tagline-dot"/>
+                    <ui:Label text="Practice" class="brand__tagline-text"/>
+                    <ui:Label text="•" class="brand__tagline-dot"/>
+                    <ui:Label text="Perform" class="brand__tagline-text"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="login-screen__main register-main">
+            <ui:VisualElement name="register-card" class="login-screen__card register-card">
+                <ui:VisualElement class="neon-glow neon-glow--frame" picking-mode="Ignore"/>
+                <ui:VisualElement class="login-screen__header">
+                    <ui:Label text="Create Account" class="login-screen__title"/>
+                    <ui:VisualElement class="login-screen__title-underline"/>
+                    <ui:Label text="Register to start your training" class="login-screen__subtitle"/>
+                </ui:VisualElement>
+
+                <ui:VisualElement class="login-screen__form">
+                    <ui:VisualElement class="login-screen__field-group">
+                        <ui:Label text="Full Name" class="login-screen__label"/>
+                        <ui:VisualElement class="login-screen__field">
+                            <ui:VisualElement class="neon-glow neon-glow--field" picking-mode="Ignore"/>
+                            <ui:VisualElement class="icon-user">
+                                <ui:VisualElement class="icon-user__head"/>
+                                <ui:VisualElement class="icon-user__body"/>
+                            </ui:VisualElement>
+                            <ui:TextField name="fullname-input" class="login-screen__input" placeholder-text="Enter your full name"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="login-screen__field-group">
+                        <ui:Label text="Username" class="login-screen__label"/>
+                        <ui:VisualElement class="login-screen__field">
+                            <ui:VisualElement class="neon-glow neon-glow--field" picking-mode="Ignore"/>
+                            <ui:VisualElement class="icon-user">
+                                <ui:VisualElement class="icon-user__head"/>
+                                <ui:VisualElement class="icon-user__body"/>
+                            </ui:VisualElement>
+                            <ui:TextField name="username-input" class="login-screen__input" placeholder-text="Choose a username"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="login-screen__field-group">
+                        <ui:Label text="Password" class="login-screen__label"/>
+                        <ui:VisualElement class="login-screen__field">
+                            <ui:VisualElement class="neon-glow neon-glow--field" picking-mode="Ignore"/>
+                            <ui:VisualElement class="icon-lock">
+                                <ui:VisualElement class="icon-lock__shackle"/>
+                                <ui:VisualElement class="icon-lock__body"><ui:VisualElement class="icon-lock__keyhole"/></ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:TextField name="password-input" class="login-screen__input login-screen__input--password" placeholder-text="Create a password" password="true"/>
+                            <ui:VisualElement name="password-toggle" class="icon-eye"><ui:VisualElement class="icon-eye__pupil"/></ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:Label text="At least 8 characters with upper-case, lower-case and a number." class="login-screen__hint"/>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="login-screen__field-group">
+                        <ui:Label text="Confirm Password" class="login-screen__label"/>
+                        <ui:VisualElement class="login-screen__field">
+                            <ui:VisualElement class="neon-glow neon-glow--field" picking-mode="Ignore"/>
+                            <ui:VisualElement class="icon-lock">
+                                <ui:VisualElement class="icon-lock__shackle"/>
+                                <ui:VisualElement class="icon-lock__body"><ui:VisualElement class="icon-lock__keyhole"/></ui:VisualElement>
+                            </ui:VisualElement>
+                            <ui:TextField name="confirm-input" class="login-screen__input login-screen__input--password" placeholder-text="Re-enter your password" password="true"/>
+                            <ui:VisualElement name="confirm-toggle" class="icon-eye"><ui:VisualElement class="icon-eye__pupil"/></ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:Label name="error-message" text="" class="login-screen__error-message"/>
+                    <ui:Label name="success-message" text="" class="login-screen__success-message"/>
+                    <ui:Button name="register-btn" text="Sign Up  →" class="login-screen__submit-btn">
+                        <ui:VisualElement class="neon-glow neon-glow--button" picking-mode="Ignore"/>
+                    </ui:Button>
+
+                    <ui:VisualElement class="auth-switch">
+                        <ui:Label text="Already have an account?" class="auth-switch__text"/>
+                        <ui:Label name="login-link" text="Login" class="auth-link"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement class="secure-bar">
+            <ui:VisualElement class="secure-bar__shield">
+                <ui:Label text="✓" class="secure-bar__check"/>
+            </ui:VisualElement>
+            <ui:Label text="Secure access" class="secure-bar__text"/>
+            <ui:Label text="•" class="secure-bar__dot"/>
+            <ui:Label text="VR Training Portal" class="secure-bar__text"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

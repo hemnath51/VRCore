@@ -1,0 +1,48 @@
+/* Registration-specific tweaks; the base theme comes from LoginScreen.uss */
+.register-main {
+    justify-content: center;
+}
+
+.register-card {
+    width: 520px;
+    padding: 26px 38px 22px 38px;
+}
+
+.register-card .login-screen__header {
+    margin-bottom: 14px;
+}
+
+.register-card .login-screen__title {
+    font-size: 34px;
+}
+
+.register-card .login-screen__title-underline {
+    margin-bottom: 10px;
+}
+
+.register-card .login-screen__subtitle {
+    font-size: 16px;
+}
+
+.register-card .login-screen__field-group {
+    margin-bottom: 10px;
+}
+
+.register-card .login-screen__label {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.register-card .login-screen__field {
+    height: 46px;
+}
+
+.register-card .login-screen__submit-btn {
+    height: 50px;
+    margin-top: 4px;
+    font-size: 22px;
+}
+
+.register-card .auth-switch {
+    margin-top: 12px;
+}

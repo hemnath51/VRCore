@@ -1,0 +1,84 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../../../UI/Styles/AppTheme.uss"/>
+    <Style src="../../UI/USS/DashboardScreen.uss"/>
+    <Style src="../../UI/USS/ModulesScreen.uss"/>
+    <ui:Template name="NavItem" src="../../UI/UXML/NavItem.uxml"/>
+
+    <ui:VisualElement name="modules-screen" class="dashboard modules-page">
+
+        <!-- ============ Header ============ -->
+        <ui:VisualElement name="header" class="header">
+            <ui:VisualElement class="brand">
+                <ui:VisualElement name="brand-logo" class="brand__logo"/>
+                <ui:VisualElement class="brand__divider"/>
+                <ui:VisualElement class="brand__text">
+                    <ui:Label name="brand-title" text="VR Training" class="brand__title"/>
+                    <ui:Label name="brand-tagline" text="Learn • Practice • Perform" class="brand__tagline"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="header__spacer"/>
+
+            <ui:VisualElement class="header__actions">
+                <ui:Button name="settings-btn" class="icon-btn" tooltip="Settings">
+                    <ui:VisualElement class="icon icon--settings icon-btn__icon" picking-mode="Ignore"/>
+                </ui:Button>
+                <ui:Button name="notification-btn" class="icon-btn" tooltip="Notifications">
+                    <ui:VisualElement class="icon icon--bell icon-btn__icon" picking-mode="Ignore"/>
+                    <ui:Label name="notification-badge" text="0" class="badge" picking-mode="Ignore"/>
+                </ui:Button>
+                <ui:Button name="profile-btn" class="profile-btn" tooltip="Account">
+                    <ui:VisualElement class="profile-btn__avatar" picking-mode="Ignore">
+                        <ui:VisualElement class="icon icon--user profile-btn__avatar-icon" picking-mode="Ignore"/>
+                    </ui:VisualElement>
+                    <ui:Label name="profile-name" text="User" class="profile-btn__name" picking-mode="Ignore"/>
+                    <ui:VisualElement class="icon icon--chevron-down profile-btn__chevron" picking-mode="Ignore"/>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- ============ Body ============ -->
+        <ui:VisualElement class="body">
+
+            <ui:VisualElement name="sidebar" class="sidebar">
+                <ui:Instance template="NavItem" name="nav-home"/>
+                <ui:Instance template="NavItem" name="nav-modules"/>
+                <ui:Instance template="NavItem" name="nav-reports"/>
+                <ui:Instance template="NavItem" name="nav-certificates"/>
+                <ui:Instance template="NavItem" name="nav-help"/>
+                <ui:VisualElement class="sidebar__spacer"/>
+                <ui:Instance template="NavItem" name="nav-logout"/>
+            </ui:VisualElement>
+
+            <ui:ScrollView name="content" class="content" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+                <ui:Label name="page-title" text="Training Modules" class="mod-title"/>
+                <ui:Label name="page-subtitle" text="Choose a module to continue your training" class="mod-subtitle"/>
+
+                <ui:VisualElement class="mod-toolbar">
+                    <ui:TextField name="module-search" placeholder-text="Search modules" class="mod-search"/>
+                    <ui:VisualElement class="mod-filters">
+                        <ui:Button name="filter-all" text="All Modules" class="mod-filter mod-filter--active"/>
+                        <ui:Button name="filter-in-progress" text="In Progress" class="mod-filter"/>
+                        <ui:Button name="filter-completed" text="Completed" class="mod-filter"/>
+                        <ui:Button name="filter-locked" text="Locked" class="mod-filter"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="module-grid" class="mod-grid"/>
+                <ui:Label name="module-empty" text="No modules match your search." class="mod-empty"/>
+            </ui:ScrollView>
+        </ui:VisualElement>
+
+        <!-- ============ Footer ============ -->
+        <ui:VisualElement name="footer" class="footer">
+            <ui:VisualElement class="footer__item">
+                <ui:VisualElement class="status-dot status-dot--ok"/>
+                <ui:Label name="status-system" text="System Ready" class="footer__text"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="footer__item">
+                <ui:VisualElement class="status-dot status-dot--info"/>
+                <ui:Label name="status-vr" text="VR Mode Active" class="footer__text"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

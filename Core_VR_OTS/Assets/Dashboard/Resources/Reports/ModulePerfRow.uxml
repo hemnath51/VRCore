@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement name="perf-row" class="rep-perf">
+        <ui:VisualElement name="perf-icon" class="icon rep-perf__icon" picking-mode="Ignore"/>
+        <ui:Label name="perf-name" class="rep-perf__name"/>
+        <ui:VisualElement class="rep-perf__track" picking-mode="Ignore">
+            <ui:VisualElement name="perf-fill" class="rep-perf__fill" picking-mode="Ignore"/>
+        </ui:VisualElement>
+        <ui:Label name="perf-value" class="rep-perf__value"/>
+    </ui:VisualElement>
+</ui:UXML>

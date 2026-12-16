@@ -1,0 +1,165 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:dash="VRCore.Dashboard" editor-extension-mode="False">
+    <Style src="../../../UI/Styles/AppTheme.uss"/>
+    <Style src="../../UI/USS/DashboardScreen.uss"/>
+    <Style src="../../UI/USS/ReportsScreen.uss"/>
+    <ui:Template name="NavItem" src="../../UI/UXML/NavItem.uxml"/>
+
+    <ui:VisualElement name="reports-screen" class="dashboard reports-page">
+
+        <!-- ============ Header ============ -->
+        <ui:VisualElement name="header" class="header">
+            <ui:VisualElement class="brand">
+                <ui:VisualElement name="brand-logo" class="brand__logo"/>
+                <ui:VisualElement class="brand__divider"/>
+                <ui:VisualElement class="brand__text">
+                    <ui:Label name="brand-title" text="VR Training" class="brand__title"/>
+                    <ui:Label name="brand-tagline" text="Learn • Practice • Perform" class="brand__tagline"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement class="header__spacer"/>
+
+            <ui:VisualElement class="header__actions">
+                <ui:Button name="settings-btn" class="icon-btn" tooltip="Settings">
+                    <ui:VisualElement class="icon icon--settings icon-btn__icon" picking-mode="Ignore"/>
+                </ui:Button>
+                <ui:Button name="notification-btn" class="icon-btn" tooltip="Notifications">
+                    <ui:VisualElement class="icon icon--bell icon-btn__icon" picking-mode="Ignore"/>
+                    <ui:Label name="notification-badge" text="0" class="badge" picking-mode="Ignore"/>
+                </ui:Button>
+                <ui:Button name="profile-btn" class="profile-btn" tooltip="Account">
+                    <ui:VisualElement class="profile-btn__avatar" picking-mode="Ignore">
+                        <ui:VisualElement class="icon icon--user profile-btn__avatar-icon" picking-mode="Ignore"/>
+                    </ui:VisualElement>
+                    <ui:Label name="profile-name" text="User" class="profile-btn__name" picking-mode="Ignore"/>
+                    <ui:VisualElement class="icon icon--chevron-down profile-btn__chevron" picking-mode="Ignore"/>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- ============ Body ============ -->
+        <ui:VisualElement class="body">
+
+            <ui:VisualElement name="sidebar" class="sidebar">
+                <ui:Instance template="NavItem" name="nav-home"/>
+                <ui:Instance template="NavItem" name="nav-modules"/>
+                <ui:Instance template="NavItem" name="nav-reports"/>
+                <ui:Instance template="NavItem" name="nav-certificates"/>
+                <ui:Instance template="NavItem" name="nav-help"/>
+                <ui:VisualElement class="sidebar__spacer"/>
+                <ui:Instance template="NavItem" name="nav-logout"/>
+            </ui:VisualElement>
+
+            <ui:ScrollView name="content" class="content" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+                <ui:VisualElement class="rep-heading">
+                    <ui:Label text="Training " class="rep-title"/>
+                    <ui:Label text="Reports" class="rep-title rep-title--accent"/>
+                </ui:VisualElement>
+                <ui:Label name="page-subtitle" text="Review your training performance and activity" class="rep-subtitle"/>
+
+                <!-- Filters and actions -->
+                <ui:VisualElement class="rep-toolbar">
+                    <ui:VisualElement class="rep-selects">
+                        <ui:VisualElement class="rep-select rep-select--date">
+                            <ui:VisualElement class="icon rep-select__icon rep-icon--calendar" picking-mode="Ignore"/>
+                            <ui:DropdownField name="filter-date" label="Date Range:" class="rep-select__field"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="rep-select rep-select--module">
+                            <ui:VisualElement class="icon rep-select__icon rep-icon--layers" picking-mode="Ignore"/>
+                            <ui:DropdownField name="filter-module" label="Module:" class="rep-select__field"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="rep-select rep-select--trainee">
+                            <ui:VisualElement class="icon rep-select__icon rep-icon--users" picking-mode="Ignore"/>
+                            <ui:DropdownField name="filter-trainee" label="Trainee:" class="rep-select__field"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+
+                    <ui:VisualElement class="rep-actions">
+                        <ui:VisualElement class="rep-actions__divider"/>
+                        <ui:Button name="export-btn" class="rep-btn rep-btn--primary">
+                            <ui:VisualElement class="icon rep-btn__icon rep-icon--download" picking-mode="Ignore"/>
+                            <ui:Label text="Export PDF" class="rep-btn__label" picking-mode="Ignore"/>
+                        </ui:Button>
+                        <ui:Button name="print-btn" class="rep-btn rep-btn--secondary">
+                            <ui:VisualElement class="icon rep-btn__icon rep-icon--print" picking-mode="Ignore"/>
+                            <ui:Label text="Print" class="rep-btn__label" picking-mode="Ignore"/>
+                        </ui:Button>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="report-toast" class="rep-toast"/>
+
+                <!-- KPI cards -->
+                <ui:VisualElement class="rep-kpis">
+                    <ui:VisualElement class="rep-kpi">
+                        <ui:VisualElement class="rep-kpi__icon-box"><ui:VisualElement class="icon rep-kpi__icon icon--trophy" picking-mode="Ignore"/></ui:VisualElement>
+                        <ui:VisualElement class="rep-kpi__text">
+                            <ui:Label text="Average Score" class="rep-kpi__label"/>
+                            <ui:Label name="kpi-score" text="--" class="rep-kpi__value"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="rep-kpi">
+                        <ui:VisualElement class="rep-kpi__icon-box"><ui:VisualElement class="icon rep-kpi__icon rep-icon--clock" picking-mode="Ignore"/></ui:VisualElement>
+                        <ui:VisualElement class="rep-kpi__text">
+                            <ui:Label text="Training Time" class="rep-kpi__label"/>
+                            <ui:Label name="kpi-time" text="--" class="rep-kpi__value"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="rep-kpi">
+                        <ui:VisualElement class="rep-kpi__icon-box"><ui:VisualElement class="icon rep-kpi__icon rep-icon--layers" picking-mode="Ignore"/></ui:VisualElement>
+                        <ui:VisualElement class="rep-kpi__text">
+                            <ui:Label text="Modules Completed" class="rep-kpi__label"/>
+                            <ui:Label name="kpi-completed" text="--" class="rep-kpi__value"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="rep-kpi">
+                        <ui:VisualElement class="rep-kpi__icon-box"><ui:VisualElement class="icon rep-kpi__icon rep-icon--shield" picking-mode="Ignore"/></ui:VisualElement>
+                        <ui:VisualElement class="rep-kpi__text">
+                            <ui:Label text="Safety Checks Passed" class="rep-kpi__label"/>
+                            <ui:Label name="kpi-safety" text="--" class="rep-kpi__value"/>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Chart + module performance -->
+                <ui:VisualElement class="rep-mid">
+                    <ui:VisualElement class="rep-panel rep-panel--chart">
+                        <ui:Label text="Performance Over Time" class="rep-panel__title"/>
+                        <dash:LineChart name="performance-chart" class="rep-chart"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement class="rep-panel rep-panel--modules">
+                        <ui:Label text="Module Performance" class="rep-panel__title"/>
+                        <ui:VisualElement name="module-performance" class="rep-modperf"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <!-- Recent attempts -->
+                <ui:VisualElement class="rep-panel rep-panel--attempts">
+                    <ui:Label text="Recent Attempts" class="rep-panel__title"/>
+                    <ui:VisualElement class="rep-table">
+                        <ui:VisualElement class="rep-row rep-row--head">
+                            <ui:Label text="Module" class="rep-cell rep-cell--module"/>
+                            <ui:Label text="Date" class="rep-cell rep-cell--date"/>
+                            <ui:Label text="Score" class="rep-cell rep-cell--score"/>
+                            <ui:Label text="Duration" class="rep-cell rep-cell--duration"/>
+                            <ui:Label text="Result" class="rep-cell rep-cell--result"/>
+                        </ui:VisualElement>
+                        <ui:VisualElement name="attempt-rows" class="rep-rows"/>
+                        <ui:Label name="attempts-empty" text="No attempts match the selected filters." class="rep-empty"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+
+        <!-- ============ Footer ============ -->
+        <ui:VisualElement name="footer" class="footer">
+            <ui:VisualElement class="footer__item">
+                <ui:VisualElement class="status-dot status-dot--ok"/>
+                <ui:Label name="status-system" text="System Ready" class="footer__text"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="footer__item">
+                <ui:VisualElement class="status-dot status-dot--info"/>
+                <ui:Label name="status-vr" text="VR Mode Active" class="footer__text"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

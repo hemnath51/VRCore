@@ -1,0 +1,22 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement class="module-card">
+        <ui:VisualElement name="module-image" class="module-card__image">
+            <ui:VisualElement name="module-placeholder" class="icon icon--image module-card__placeholder"/>
+            <ui:Label name="module-number" class="module-card__badge"/>
+            <ui:Label name="module-duration" class="module-card__duration"/>
+        </ui:VisualElement>
+        <ui:VisualElement class="module-card__body">
+            <ui:Label name="module-title" class="module-card__title"/>
+            <ui:Label name="module-description" class="module-card__desc"/>
+            <ui:VisualElement class="module-card__objectives">
+                <ui:Label name="module-objective-1" class="module-card__objective"/>
+                <ui:Label name="module-objective-2" class="module-card__objective"/>
+            </ui:VisualElement>
+            <ui:VisualElement class="module-card__spacer"/>
+            <ui:Button name="module-button" class="module-btn">
+                <ui:VisualElement name="module-btn-icon" class="icon module-btn__icon" picking-mode="Ignore"/>
+                <ui:Label name="module-btn-label" class="module-btn__label" picking-mode="Ignore"/>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
